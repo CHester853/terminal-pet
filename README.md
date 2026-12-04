@@ -6,6 +6,7 @@ Animated desktop pets for [Codex](https://github.com/openai/codex) and Orca, dra
 |---|---|
 | Keith Haring x Spidy | [`pets/keith-haring-spidy`](pets/keith-haring-spidy) |
 | Keith Haring x Deadpooly | [`pets/keith-haring-deadpooly`](pets/keith-haring-deadpooly) |
+| Keith Haring x Mixed | [`pets/keith-haring-mixed`](pets/keith-haring-mixed) |
 
 ## Install a pet
 
@@ -84,8 +85,8 @@ Format reference: [awesome-codex-pets pet contract](https://github.com/gennadi-k
 
 ## License and fan-art notice
 
-Keith Haring x Spidy and Keith Haring x Deadpooly are **non-commercial fan art**. Spider-Man and Deadpool are trademarks and copyrights of Marvel / Disney. Deadpooly was drawn from a Pinterest reference.
-This project is not affiliated with or endorsed by Marvel, Disney, or the Keith Haring Foundation.
+Keith Haring x Spidy, Keith Haring x Deadpooly, and Keith Haring x Mixed are **non-commercial fan art**. Spider-Man, Deadpool, Captain America, Iron Man, Wolverine, Hulk, and Thor are trademarks and copyrights of Marvel / Disney. Green Lantern is a trademark and copyright of DC / Warner Bros. Deadpooly was drawn from a Pinterest reference.
+This project is not affiliated with or endorsed by Marvel, Disney, DC, Warner Bros., or the Keith Haring Foundation.
 Do not sell it or use it commercially. If a rights holder asks, it will be taken down.
 
 The original drawings are shared under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), to the extent the author holds rights in them.
