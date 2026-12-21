@@ -7,6 +7,7 @@ Animated desktop pets for [Codex](https://github.com/openai/codex) and Orca, dra
 | Keith Haring x Spidy | [`pets/keith-haring-spidy`](pets/keith-haring-spidy) |
 | Keith Haring x Deadpooly | [`pets/keith-haring-deadpooly`](pets/keith-haring-deadpooly) |
 | Keith Haring x Mixed | [`pets/keith-haring-mixed`](pets/keith-haring-mixed) |
+| Keith Haring x Snooply | [`pets/keith-haring-snooply`](pets/keith-haring-snooply) |
 
 ## Install a pet
 
@@ -56,7 +57,7 @@ Needs Python 3 and Pillow (`pip install pillow`).
 
 ```bash
 python3 build_pet.py "Keith Haring x Spidy" keith-haring-spidy "Keith Haring x Spidy" \
-  "Non-commercial fan art: Spider-Man in a Keith Haring-inspired style. Not affiliated with or endorsed by Marvel, Disney, or the Keith Haring Foundation."
+  "Non-commercial fan art: Spider-Man in a Keith Haring-inspired style, drawn from a Pinterest reference. Not affiliated with or endorsed by Marvel, Disney, or the Keith Haring Foundation."
 ```
 
 Arguments: frames folder, pet id, display name, and an optional description.
@@ -85,8 +86,8 @@ Format reference: [awesome-codex-pets pet contract](https://github.com/gennadi-k
 
 ## License and fan-art notice
 
-Keith Haring x Spidy, Keith Haring x Deadpooly, and Keith Haring x Mixed are **non-commercial fan art**. Spider-Man, Deadpool, Captain America, Iron Man, Wolverine, Hulk, and Thor are trademarks and copyrights of Marvel / Disney. Green Lantern is a trademark and copyright of DC / Warner Bros. Deadpooly was drawn from a Pinterest reference.
-This project is not affiliated with or endorsed by Marvel, Disney, DC, Warner Bros., or the Keith Haring Foundation.
+Keith Haring x Spidy, Keith Haring x Deadpooly, Keith Haring x Mixed, and Keith Haring x Snooply are **non-commercial fan art**. Spider-Man, Deadpool, Captain America, Iron Man, Wolverine, Hulk, and Thor are trademarks and copyrights of Marvel / Disney. Snoopy and Charlie Brown are trademarks and copyrights of Peanuts Worldwide. Every drawing was made from a Pinterest reference.
+This project is not affiliated with or endorsed by Marvel, Disney, Peanuts Worldwide, or the Keith Haring Foundation.
 Do not sell it or use it commercially. If a rights holder asks, it will be taken down.
 
 The original drawings are shared under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), to the extent the author holds rights in them.
